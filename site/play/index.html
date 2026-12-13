@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101923"><meta name="description" content="Play OpenRA-inspired browser RTS skirmishes on GitHub Pages.">
+<title>OpenRA: Browser Command</title><link rel="stylesheet" href="./game.css">
+</head>
+<body>
+<div class="shell">
+<header class="topbar"><a class="brand" href="../">OPENRA <span> BROWSER COMMAND</span></a><div class="status"><span id="clock">00:00</span><span id="state">READY</span><span id="credits">Credits: 8000</span></div></header>
+<main class="layout">
+<section class="battle">
+<div class="map-head"><span>OPERATION: IRON FRONT</span><span id="objective">Destroy the enemy command center</span></div>
+<div class="canvas-wrap"><canvas id="world" aria-label="Real-time strategy battlefield"></canvas><div id="toast" role="status"></div></div>
+<div class="map-foot"><span>WASD / edge scroll: camera · Left click: select · Drag: box select · Right click: order</span><span id="coords">SECTOR 01</span></div>
+</section>
+<aside class="sidebar">
+<section class="panel"><h2>COMMAND</h2><div id="selection" class="selection">Select a unit or structure</div><div class="actions">
+<button data-action="train-rifle">Train rifle infantry <b>300</b></button><button data-action="train-tank">Build light tank <b>700</b></button><button data-action="build-power">Power plant <b>500</b></button><button data-action="build-refinery">Ore refinery <b>1200</b></button><button data-action="build-barracks">Barracks <b>900</b></button>
+</div></section>
+<section class="panel"><h2>FORCES</h2><div id="forces">Infantry: 0 · Vehicles: 0</div><div class="bar"><span id="healthbar"></span></div><small>Selected unit health</small></section>
+<section class="panel"><h2>RADAR</h2><canvas id="radar" width="220" height="140"></canvas><small>Friendly units: green · Hostiles: red</small></section>
+<section class="panel help"><h2>FIELD MANUAL</h2><p>Capture ore fields with refineries to generate credits. Train infantry and tanks, then attack the enemy base.</p><p>Build structures on open ground near your base. Select multiple units by dragging a box. Right-click ground to move; right-click enemies to attack.</p><button id="pause">Pause simulation</button><button id="restart">Restart mission</button></section>
+</aside>
+</main>
+<footer>Browser RTS prototype · Single-player skirmish · No server required</footer>
+</div>
+<script src="./game.js" defer></script>
+</body></html>
